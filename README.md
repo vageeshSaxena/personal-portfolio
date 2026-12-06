@@ -1,5 +1,8 @@
 # vCard - Personal portfolio
 
+> **Editing this site? Read [EDITING.md](./EDITING.md) first** — it maps every piece of
+> text to the `EDIT:` anchor in `index.html`.
+
 ![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/vcard-personal-portfolio)
 ![GitHub stars](https://img.shields.io/github/stars/codewithsadee/vcard-personal-portfolio?style=social)
 ![GitHub forks](https://img.shields.io/github/forks/codewithsadee/vcard-personal-portfolio?style=social)

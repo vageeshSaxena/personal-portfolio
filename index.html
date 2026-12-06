@@ -1,11 +1,23 @@
 <!DOCTYPE html>
+<!--
+  ──────────────────────────────────────────────────────────────
+  THIS FILE IS THE ENTIRE SITE CONTENT.
+  Every word on the page is plain text inside this file.
+  Search (Ctrl+F) for "EDIT:" to jump to a section, e.g.
+  EDIT:SIDEBAR, EDIT:ABOUT, EDIT:PUBLICATIONS.
+  What lives where, and how to change it: see EDITING.md
+  ──────────────────────────────────────────────────────────────
+-->
 <html lang="en">
 
 <head>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>vCard - Personal Portfolio</title>
+  <title>Vageesh Saxena — Machine Learning for Climate &amp; Agriculture</title>
+  <meta name="description"
+    content="Vageesh Saxena — postdoctoral researcher at Maastricht University working on machine learning for climate change and agriculture: crop yield forecasting, NLP, multimodal learning and responsible AI.">
+  <meta name="author" content="Vageesh Saxena">
 
   <!--
     - favicon
@@ -34,6 +46,19 @@
   <main>
 
     <!--
+      EDIT HERE · SIDEBAR (visible on every page)
+      ──────────────────────────────────────────────────────────
+      Your name, job title, photo and contact icons.
+      · name        <h1 class="name">
+      · job title   <p class="title">
+      · photo       <img src="./assets/images/picture.jpeg">
+      · email/phone/location   inside <ul class="contact-list">
+      · social links            inside <ul class="social-list">
+      Change only the text between > and <, and URLs inside href="".
+      Search anchor: EDIT:SIDEBAR
+      Full map of every file: EDITING.md
+    -->
+    <!--
       - #SIDEBAR
     -->
 
@@ -42,13 +67,13 @@
       <div class="sidebar-info">
 
         <figure class="avatar-box">
-          <img src="./assets/images/my-avatar.png" alt="Richard hanrick" width="80">
+          <img src="./assets/images/picture.jpeg" alt="Portrait of Vageesh Saxena" width="150" height="150">
         </figure>
 
         <div class="info-content">
-          <h1 class="name" title="Richard hanrick">Richard hanrick</h1>
+          <h1 class="name" title="Vageesh Saxena">Vageesh Saxena</h1>
 
-          <p class="title">Web developer</p>
+          <p class="title">Postdoctoral Researcher · AI for Climate &amp; Agriculture</p>
         </div>
 
         <button class="info_more-btn" data-sidebar-btn>
@@ -74,7 +99,7 @@
             <div class="contact-info">
               <p class="contact-title">Email</p>
 
-              <a href="mailto:richard@example.com" class="contact-link">richard@example.com</a>
+              <a href="mailto:vageeshsaxena@gmail.com" class="contact-link">vageeshsaxena@gmail.com</a>
             </div>
 
           </li>
@@ -88,21 +113,7 @@
             <div class="contact-info">
               <p class="contact-title">Phone</p>
 
-              <a href="tel:+12133522795" class="contact-link">+1 (213) 352-2795</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Birthday</p>
-
-              <time datetime="1982-06-23">June 23, 1982</time>
+              <a href="tel:+4915229195145" class="contact-link">+49 1522 9195145</a>
             </div>
 
           </li>
@@ -116,7 +127,7 @@
             <div class="contact-info">
               <p class="contact-title">Location</p>
 
-              <address>Sacramento, California, USA</address>
+              <address>Maastricht, Netherlands</address>
             </div>
 
           </li>
@@ -128,24 +139,44 @@
         <ul class="social-list">
 
           <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-facebook"></ion-icon>
+            <a href="https://github.com/vageeshSaxena" class="social-link" aria-label="GitHub" title="GitHub">
+              <ion-icon name="logo-github"></ion-icon>
             </a>
           </li>
 
           <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-twitter"></ion-icon>
+            <a href="https://www.linkedin.com/in/vageesh-saxena/" class="social-link" aria-label="LinkedIn"
+              title="LinkedIn">
+              <ion-icon name="logo-linkedin"></ion-icon>
             </a>
           </li>
 
           <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-instagram"></ion-icon>
+            <a href="https://scholar.google.com/citations?user=fVLj_hsAAAAJ" class="social-link"
+              aria-label="Google Scholar" title="Google Scholar">
+              <ion-icon name="school-outline"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://orcid.org/0000-0003-3404-7643" class="social-link" aria-label="ORCID"
+              title="ORCID">
+              <ion-icon name="finger-print-outline"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="mailto:vageeshsaxena@gmail.com" class="social-link" aria-label="Email" title="Email">
+              <ion-icon name="mail-outline"></ion-icon>
             </a>
           </li>
 
         </ul>
+
+        <a href="./assets/docs/ATS_Friendly_Technical_Resume.pdf" class="cv-link" download>
+          <ion-icon name="download-outline"></ion-icon>
+          <span>Download full CV</span>
+        </a>
 
       </div>
 
@@ -165,6 +196,15 @@
         - #NAVBAR
       -->
 
+      <!--
+        EDIT HERE · TOP NAVIGATION (one button per page)
+        ──────────────────────────────────────────────────────────
+        Each button's text must exactly match a page's data-page value.
+        e.g. <button ...>Experience</button>  <->  data-page="experience"
+        Pages on this site: About, Experience, Publications.
+        Search anchor: EDIT:NAV
+        Full map of every file: EDITING.md
+      -->
       <nav class="navbar">
 
         <ul class="navbar-list">
@@ -174,19 +214,15 @@
           </li>
 
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
+            <button class="navbar-link" data-nav-link>Experience</button>
           </li>
 
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
+            <button class="navbar-link" data-nav-link>Publications</button>
           </li>
 
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Blog</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
+            <button class="navbar-link" data-nav-link>Reading</button>
           </li>
 
         </ul>
@@ -201,6 +237,14 @@
         - #ABOUT
       -->
 
+      <!--
+        EDIT HERE · PAGE 1 · ABOUT — the two intro paragraphs
+        ──────────────────────────────────────────────────────────
+        Edit the text inside the two <p> ... </p> blocks below.
+        The <h2> is the page heading.
+        Search anchor: EDIT:ABOUT
+        Full map of every file: EDITING.md
+      -->
       <article class="about  active" data-page="about">
 
         <header>
@@ -209,17 +253,18 @@
 
         <section class="about-text">
           <p>
-            I'm Creative Director and UI/UX Designer from Sydney, Australia, working in web development and print media.
-            I enjoy
-            turning complex problems into simple, beautiful and intuitive designs.
+            I am a postdoctoral researcher at Maastricht University with six years of experience applying machine
+            learning to problems that matter outside the lab. My current work is on climate change and agriculture:
+            forecasting crop yields reliably enough that farmers and policymakers can act on the numbers, including how
+            uncertain those numbers are.
           </p>
 
           <p>
-            My job is to build your website so that it is functional and user-friendly but at the same time attractive.
-            Moreover, I
-            add personal touch to your product and make sure that is eye-catching and easy to use. My aim is to bring
-            across your
-            message and identity in the most creative way. I created web design for many famous brand companies.
+            I build physics-aligned time-series and vision models, and the open-source tooling around them — SDKs and
+            dashboards for training, evaluating and deploying forecasting models. I care about responsible
+            open-source solutions that hold up in the real world, and I have spent much of my research career making
+            models explainable enough to be trusted, from authorship attribution on trafficking networks to the
+            interpretability framework TX-Ray.
           </p>
         </section>
 
@@ -228,24 +273,32 @@
           - service
         -->
 
+        <!--
+          EDIT HERE · ABOUT · "What I work on" — four cards
+          ──────────────────────────────────────────────────────────
+          One card = <li class="service-item"> ... </li>.
+          Copy a whole card block to add a fifth; delete one to drop it.
+          Search anchor: EDIT:FOCUS
+          Full map of every file: EDITING.md
+        -->
         <section class="service">
 
-          <h3 class="h3 service-title">What i'm doing</h3>
+          <h3 class="h3 service-title">What I work on</h3>
 
           <ul class="service-list">
 
             <li class="service-item">
 
               <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg
-                " alt="design icon" width="40">
+                <ion-icon name="analytics-outline" aria-hidden="true"></ion-icon>
               </div>
 
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web design</h4>
+                <h4 class="h4 service-item-title">Crop yield forecasting</h4>
 
                 <p class="service-item-text">
-                  The most modern and high-quality design made at a professional level.
+                  Physics-aligned time-series and vision models for in-season and end-of-season yield prediction, with
+                  uncertainty across best-, worst- and most-likely scenarios.
                 </p>
               </div>
 
@@ -254,14 +307,15 @@
             <li class="service-item">
 
               <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
+                <ion-icon name="language-outline" aria-hidden="true"></ion-icon>
               </div>
 
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web development</h4>
+                <h4 class="h4 service-item-title">Language &amp; multimodal models</h4>
 
                 <p class="service-item-text">
-                  High-quality development of sites at the professional level.
+                  Fine-tuned LLMs, retrieval-augmented generation and multimodal representation learning — authorship
+                  attribution, information retrieval and linking actors across noisy online data.
                 </p>
               </div>
 
@@ -270,14 +324,15 @@
             <li class="service-item">
 
               <div class="service-icon-box">
-                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40">
+                <ion-icon name="shield-checkmark-outline" aria-hidden="true"></ion-icon>
               </div>
 
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Mobile apps</h4>
+                <h4 class="h4 service-item-title">Responsible &amp; explainable AI</h4>
 
                 <p class="service-item-text">
-                  Professional development of applications for iOS and Android.
+                  Interpretability that answers a real question: what a model learned, when, and why.
+                  Privacy-preserving data processing and published guidelines for sensitive NLP tasks.
                 </p>
               </div>
 
@@ -286,216 +341,18 @@
             <li class="service-item">
 
               <div class="service-icon-box">
-                <img src="./assets/images/icon-photo.svg" alt="camera icon" width="40">
+                <ion-icon name="terminal-outline" aria-hidden="true"></ion-icon>
               </div>
 
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Photography</h4>
+                <h4 class="h4 service-item-title">Open-source tooling</h4>
 
                 <p class="service-item-text">
-                  I make high-quality photos of any category at a professional level.
+                  Data-agnostic Python frameworks — training, evaluation, fine-tuning and deployment — plus dashboards
+                  that make model output usable by non-specialists.
                 </p>
               </div>
 
-            </li>
-
-          </ul>
-
-        </section>
-
-
-        <!--
-          - testimonials
-        -->
-
-        <section class="testimonials">
-
-          <h3 class="h3 testimonials-title">Testimonials</h3>
-
-          <ul class="testimonials-list has-scrollbar">
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Daniel lewis</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-2.png" alt="Jessica miller" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Jessica miller</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-3.png" alt="Emily evans" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Emily evans</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-4.png" alt="Henry william" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Henry william</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-          </ul>
-
-        </section>
-
-
-        <!--
-          - testimonials modal
-        -->
-
-        <div class="modal-container" data-modal-container>
-
-          <div class="overlay" data-overlay></div>
-
-          <section class="testimonials-modal">
-
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
-            </button>
-
-            <div class="modal-img-wrapper">
-              <figure class="modal-avatar-box">
-                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
-              </figure>
-
-              <img src="./assets/images/icon-quote.svg" alt="quote icon">
-            </div>
-
-            <div class="modal-content">
-
-              <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
-
-              <time datetime="2021-06-14">14 June, 2021</time>
-
-              <div data-modal-text>
-                <p>
-                  Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                  lot of experience
-                  and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                  consectetur adipiscing
-                  elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                </p>
-              </div>
-
-            </div>
-
-          </section>
-
-        </div>
-
-
-        <!--
-          - clients
-        -->
-
-        <section class="clients">
-
-          <h3 class="h3 clients-title">Clients</h3>
-
-          <ul class="clients-list has-scrollbar">
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-1-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-2-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-3-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-4-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-5-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-6-color.png" alt="client logo">
-              </a>
             </li>
 
           </ul>
@@ -509,13 +366,13 @@
 
 
       <!--
-        - #RESUME
+        - #EXPERIENCE
       -->
 
-      <article class="resume" data-page="resume">
+      <article class="resume" data-page="experience">
 
         <header>
-          <h2 class="h2 article-title">Resume</h2>
+          <h2 class="h2 article-title">Experience</h2>
         </header>
 
         <section class="timeline">
@@ -525,48 +382,96 @@
               <ion-icon name="book-outline"></ion-icon>
             </div>
 
-            <h3 class="h3">Education</h3>
+            <!--
+              EDIT HERE · EXPERIENCE · Research timeline
+              ──────────────────────────────────────────────────────────
+              One entry = <li class="timeline-item"> ... </li>:
+                <h4 class="timeline-item-title">  = role
+                <span class="timeline-text">      = dates (small text after the role)
+                <p>                                = description
+              Copy a whole <li> block to add an entry, delete one to remove it.
+              Search anchor: EDIT:RESEARCH
+              Full map of every file: EDITING.md
+            -->
+            <h3 class="h3">Research</h3>
           </div>
 
           <ol class="timeline-list">
 
             <li class="timeline-item">
 
-              <h4 class="h4 timeline-item-title">University school of the arts</h4>
+              <h4 class="h4 timeline-item-title">Postdoctoral Researcher — Climate Change &amp; AI</h4>
 
-              <span>2007 — 2008</span>
+              <span>Apr 2025 — Present</span>
+
+              <p class="timeline-meta">
+                Ambrosia Project (EU-Horizon Grant 101181300) · Maastricht University, Netherlands
+              </p>
 
               <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
+                Climate change makes it hard for farmers and policymakers to assess food production risk, which needs
+                reliable short- and long-term yield forecasts. I am developing physics-aligned time-series and vision
+                models for in-season and end-of-season forecasting with uncertainty estimation, and a data-agnostic
+                Python framework (SDK + dashboard) for training, evaluating, fine-tuning and deploying those models.
               </p>
 
             </li>
 
             <li class="timeline-item">
 
-              <h4 class="h4 timeline-item-title">New york academy of art</h4>
+              <h4 class="h4 timeline-item-title">Doctoral Researcher — Machine Learning for Connecting Online
+                Trafficking Activities</h4>
 
-              <span>2006 — 2007</span>
+              <span>Nov 2020 — Dec 2024</span>
+
+              <p class="timeline-meta">
+                Maastricht University, Netherlands
+              </p>
 
               <p class="timeline-text">
-                Ratione voluptatem sequi nesciunt, facere quisquams facere menda ossimus, omnis voluptas assumenda est
-                omnis..
+                Existing trafficking-detection methods rely on catchphrases or private identifiers, which limits their
+                scope and adaptability. I applied privacy-preserving data processing and fine-tuned LLMs to learn
+                patterns in writing and photometric style, using classification and retrieval to link related actors —
+                producing new datasets and a responsible framework that connects trafficking-related actors into a
+                knowledge graph.
               </p>
 
             </li>
 
             <li class="timeline-item">
 
-              <h4 class="h4 timeline-item-title">High school of art and design</h4>
+              <h4 class="h4 timeline-item-title">Research Assistant (part-time)</h4>
 
-              <span>2002 — 2004</span>
+              <span>Oct 2018 — Oct 2020</span>
+
+              <p class="timeline-meta">
+                German Research Center for Artificial Intelligence (DFKI), Germany
+              </p>
 
               <p class="timeline-text">
-                Duis aute irure dolor in reprehenderit in voluptate, quila voluptas mag odit aut fugit, sed consequuntur
-                magni dolores
-                eos.
+                NLP explainability offered little visibility into knowledge transfer between pre-training and
+                fine-tuning. I developed <strong>TX-Ray</strong>, an interpretability framework that quantifies and
+                visualises neural model learning during adaptation, revealing how language models acquire linguistic
+                abstractions during fine-tuning and enabling model pruning for better generalisation.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Research Assistant (part-time)</h4>
+
+              <span>Apr 2018 — Sep 2018</span>
+
+              <p class="timeline-meta">
+                Hasso Plattner Institute, Germany
+              </p>
+
+              <p class="timeline-text">
+                Transaction patterns and anomalies in Ethereum blockchain networks are hard to see at scale. I applied
+                network theory to transactional data, automated network-graph generation and ran anomaly-detection
+                experiments, identifying patterns and anomalous behaviour that improved insight into blockchain network
+                dynamics.
               </p>
 
             </li>
@@ -579,53 +484,113 @@
 
           <div class="title-wrapper">
             <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
+              <ion-icon name="briefcase-outline"></ion-icon>
             </div>
 
-            <h3 class="h3">Experience</h3>
+            <!--
+              EDIT HERE · EXPERIENCE · Industry timeline
+              ──────────────────────────────────────────────────────────
+              Same block shape as the Research timeline above.
+              Search anchor: EDIT:INDUSTRY
+              Full map of every file: EDITING.md
+            -->
+            <h3 class="h3">Industry</h3>
           </div>
 
           <ol class="timeline-list">
 
             <li class="timeline-item">
 
-              <h4 class="h4 timeline-item-title">Creative director</h4>
+              <h4 class="h4 timeline-item-title">Electronics R&amp;D Consultant</h4>
 
-              <span>2015 — Present</span>
+              <span>Apr 2017 — Oct 2017</span>
 
-              <p class="timeline-text">
-                Nemo enim ipsam voluptatem blanditiis praesentium voluptum delenit atque corrupti, quos dolores et qvuas
-                molestias
-                exceptur.
-              </p>
+              <p class="timeline-meta">FootLoose Labs Inc., India</p>
 
             </li>
 
             <li class="timeline-item">
 
-              <h4 class="h4 timeline-item-title">Art director</h4>
+              <h4 class="h4 timeline-item-title">Assistant Software Engineer</h4>
 
-              <span>2013 — 2015</span>
+              <span>Apr 2016 — Oct 2017</span>
 
-              <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
-              </p>
+              <p class="timeline-meta">Tata Consultancy Services, India</p>
 
             </li>
 
             <li class="timeline-item">
 
-              <h4 class="h4 timeline-item-title">Web designer</h4>
+              <h4 class="h4 timeline-item-title">Technical Manager / Senior R&amp;D Engineer</h4>
 
-              <span>2010 — 2013</span>
+              <span>Nov 2015 — Feb 2016</span>
 
-              <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
-              </p>
+              <p class="timeline-meta">Wingfotech Excellence, India</p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">R&amp;D Intern — Fighting Human Trafficking</h4>
+
+              <span>June 2022 — May 2023</span>
+
+              <p class="timeline-meta">Software, Inc., United States</p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="school-outline"></ion-icon>
+            </div>
+
+            <!--
+              EDIT HERE · EXPERIENCE · Education timeline
+              ──────────────────────────────────────────────────────────
+              Same block shape again: one <li class="timeline-item"> per degree.
+              Search anchor: EDIT:EDUCATION
+              Full map of every file: EDITING.md
+            -->
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Ph.D. — Connecting Online Criminal Behavior with Machine Learning
+              </h4>
+
+              <span>2020 — 2025</span>
+
+              <p class="timeline-meta">Maastricht University, Netherlands</p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">M.Sc. — Machine Learning (Cognitive Systems: Language, Learning, and
+                Reasoning)</h4>
+
+              <span>2017 — 2020</span>
+
+              <p class="timeline-meta">University of Potsdam, Germany</p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">B.Tech. — Electronics and Communication Engineering</h4>
+
+              <span>2011 — 2015</span>
+
+              <p class="timeline-meta">Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, India</p>
 
             </li>
 
@@ -635,304 +600,105 @@
 
         <section class="skill">
 
-          <h3 class="h3 skills-title">My skills</h3>
+          <!--
+            EDIT HERE · EXPERIENCE · Technical toolkit (keyword chips)
+            ──────────────────────────────────────────────────────────
+            Each chip is an <li> with one word/phrase inside; grouped under
+            a small heading. Add or delete <li> lines freely.
+            Search anchor: EDIT:TOOLKIT
+            Full map of every file: EDITING.md
+          -->
+          <h3 class="h3 skills-title">Technical toolkit</h3>
 
-          <ul class="skills-list content-card">
+          <div class="toolkit-list">
 
-            <li class="skills-item">
+            <div class="toolkit-group">
+              <p class="toolkit-label">Languages &amp; tools</p>
 
-              <div class="title-wrapper">
-                <h5 class="h5">Web design</h5>
-                <data value="80">80%</data>
-              </div>
+              <ul class="toolkit-tags">
+                <li>Python</li>
+                <li>SQL</li>
+                <li>Linux</li>
+                <li>Docker</li>
+                <li>Git</li>
+                <li>CI/CD</li>
+                <li>LaTeX</li>
+                <li>Web scraping</li>
+              </ul>
+            </div>
 
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
+            <div class="toolkit-group">
+              <p class="toolkit-label">Frameworks &amp; libraries</p>
 
-            </li>
+              <ul class="toolkit-tags">
+                <li>PyTorch</li>
+                <li>PyTorch Lightning</li>
+                <li>Hugging Face</li>
+                <li>Transformers</li>
+                <li>DeepSpeed</li>
+                <li>LangChain</li>
+                <li>LangGraph</li>
+                <li>FAISS</li>
+                <li>Nixtla</li>
+                <li>scikit-learn</li>
+                <li>Keras</li>
+                <li>OpenCV</li>
+                <li>TorchVision</li>
+                <li>timm</li>
+                <li>Optuna</li>
+                <li>SHAP</li>
+                <li>LIME</li>
+                <li>Captum</li>
+                <li>NumPy</li>
+                <li>Pandas</li>
+                <li>SciPy</li>
+                <li>Matplotlib</li>
+                <li>Plotly</li>
+                <li>Weights &amp; Biases</li>
+                <li>NLTK</li>
+                <li>BeautifulSoup</li>
+                <li>Scrapy</li>
+              </ul>
+            </div>
 
-            <li class="skills-item">
+            <div class="toolkit-group">
+              <p class="toolkit-label">Methods &amp; learning paradigms</p>
 
-              <div class="title-wrapper">
-                <h5 class="h5">Graphic design</h5>
-                <data value="70">70%</data>
-              </div>
+              <ul class="toolkit-tags">
+                <li>Time-series forecasting</li>
+                <li>Uncertainty estimation</li>
+                <li>LLMs &amp; VLMs</li>
+                <li>Retrieval-augmented generation</li>
+                <li>Multimodal learning</li>
+                <li>Authorship attribution</li>
+                <li>Few-shot / zero-shot learning</li>
+                <li>Transfer learning</li>
+                <li>Continual learning</li>
+                <li>Self- &amp; semi-supervised learning</li>
+                <li>Contrastive learning</li>
+                <li>Knowledge distillation</li>
+                <li>Active learning</li>
+                <li>LoRA</li>
+              </ul>
+            </div>
 
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 70%;"></div>
-              </div>
+            <div class="toolkit-group">
+              <p class="toolkit-label">Model development</p>
 
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Branding</h5>
-                <data value="90">90%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">WordPress</h5>
-                <data value="50">50%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 50%;"></div>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="portfolio">
-
-        <header>
-          <h2 class="h2 article-title">Portfolio</h2>
-        </header>
-
-        <section class="projects">
-
-          <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web design</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Applications</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web development</button>
-            </li>
-
-          </ul>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value>Select category</div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-
-            </button>
-
-            <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web design</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Applications</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web development</button>
-              </li>
-
-            </ul>
+              <ul class="toolkit-tags">
+                <li>Distributed GPU training</li>
+                <li>Hyperparameter optimisation</li>
+                <li>Model compression</li>
+                <li>Quantisation</li>
+                <li>Evaluation &amp; benchmarking</li>
+                <li>Computer vision</li>
+                <li>Natural language processing</li>
+                <li>Explainability</li>
+              </ul>
+            </div>
 
           </div>
 
-          <ul class="project-list">
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-1.jpg" alt="finance" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Finance</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-2.png" alt="orizon" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Orizon</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-3.jpg" alt="fundo" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Fundo</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-4.png" alt="brawlhalla" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Brawlhalla</h3>
-
-                <p class="project-category">Applications</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-5.png" alt="dsm." loading="lazy">
-                </figure>
-
-                <h3 class="project-title">DSM.</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-6.png" alt="metaspark" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">MetaSpark</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-7.png" alt="summary" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Summary</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-8.jpg" alt="task manager" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Task Manager</h3>
-
-                <p class="project-category">Applications</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-9.png" alt="arrival" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Arrival</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-          </ul>
-
         </section>
 
       </article>
@@ -942,237 +708,380 @@
 
 
       <!--
-        - #BLOG
+        - #PUBLICATIONS
       -->
-
-      <article class="blog" data-page="blog">
-
-        <header>
-          <h2 class="h2 article-title">Blog</h2>
-        </header>
-
-        <section class="blog-posts">
-
-          <ul class="blog-posts-list">
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-1.jpg" alt="Design conferences in 2022" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design conferences in 2022</h3>
-
-                  <p class="blog-text">
-                    Veritatis et quasi architecto beatae vitae dicta sunt, explicabo.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-2.jpg" alt="Best fonts every designer" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Best fonts every designer</h3>
-
-                  <p class="blog-text">
-                    Sed ut perspiciatis, nam libero tempore, cum soluta nobis est eligendi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-3.jpg" alt="Design digest #80" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #80</h3>
-
-                  <p class="blog-text">
-                    Excepteur sint occaecat cupidatat no proident, quis nostrum exercitationem ullam corporis suscipit.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-4.jpg" alt="UI interactions of the week" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">UI interactions of the week</h3>
-
-                  <p class="blog-text">
-                    Enim ad minim veniam, consectetur adipiscing elit, quis nostrud exercitation ullamco laboris nisi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-5.jpg" alt="The forgotten art of spacing" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">The forgotten art of spacing</h3>
-
-                  <p class="blog-text">
-                    Maxime placeat, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-6.jpg" alt="Design digest #79" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #79</h3>
-
-                  <p class="blog-text">
-                    Optio cumque nihil impedit uo minus quod maxime placeat, velit esse cillum.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
 
       <!--
-        - #CONTACT
+        EDIT HERE · PAGE 3 · PUBLICATIONS
+        ──────────────────────────────────────────────────────────
+        One paper = <div class="pub-item"> ... </div>.
+        Inside a paper: title (h3), authors (p), venue (p), year badge.
+        Copy a whole <div class="pub-item"> block to add a paper.
+        Your own name is wrapped in <b> ... </b> — keep that.
+        Search anchor: EDIT:PUBLICATIONS
+        Full map of every file: EDITING.md
       -->
-
-      <article class="contact" data-page="contact">
+      <article class="publications" data-page="publications">
 
         <header>
-          <h2 class="h2 article-title">Contact</h2>
+          <h2 class="h2 article-title">Publications</h2>
         </header>
 
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d199666.5651251294!2d-121.58334177520186!3d38.56165006739519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x809ac672b28397f9%3A0x921f6aaa74197fdb!2sSacramento%2C%20CA%2C%20USA!5e0!3m2!1sen!2sbd!4v1647608789441!5m2!1sen!2sbd"
-              width="400" height="300" loading="lazy"></iframe>
-          </figure>
+        <section class="pub-list">
+
+          <div class="pub-item">
+
+            <h3 class="pub-title">
+              Benchmarking the State of AI for Crop Yield Forecasting: A Global Assessment Across Modeling Paradigms
+            </h3>
+
+            <p class="pub-authors">
+              Kallenberg, M., Janz, P., Jörges, C., <b>Saxena, V.</b>, et al.
+            </p>
+
+            <p class="pub-venue">
+              <span class="venue-name">ACM SIGKDD — Conference on Knowledge Discovery and Data Mining</span>
+              <span class="pub-year">2027</span>
+            </p>
+
+          </div>
+
+          <div class="pub-item">
+
+            <h3 class="pub-title">
+              MATCHED: Multimodal Authorship-Attribution To Combat Human Trafficking in Escort-Advertisement Data
+            </h3>
+
+            <p class="pub-authors">
+              <b>Saxena, V.</b>, Bashpole, B., Van Dijck, G., &amp; Spanakis, G.
+            </p>
+
+            <p class="pub-venue">
+              <span class="venue-name">Findings of ACL 2025</span>
+              <span>pp. 4334–4373 · Vienna, Austria</span>
+              <span class="pub-year">2025</span>
+            </p>
+
+          </div>
+
+          <div class="pub-item">
+
+            <h3 class="pub-title">
+              ColBERT-XM: A Modular Multi-Vector Representation Model for Zero-Shot Multilingual Information Retrieval
+            </h3>
+
+            <p class="pub-authors">
+              Louis, A., <b>Saxena, V.</b>, Van Dijck, G., &amp; Spanakis, G.
+            </p>
+
+            <p class="pub-venue">
+              <span class="venue-name">COLING 2025</span>
+              <span>pp. 4370–4383 · Abu Dhabi, UAE</span>
+              <span class="pub-year">2025</span>
+            </p>
+
+          </div>
+
+          <div class="pub-item">
+
+            <h3 class="pub-title">
+              Responsible guidelines for authorship attribution tasks in NLP
+            </h3>
+
+            <p class="pub-authors">
+              <b>Saxena, V.</b>, Tamo-Larrieux, A., Van Dijck, G., et al.
+            </p>
+
+            <p class="pub-venue">
+              <span class="venue-name">Ethics and Information Technology 27, 16 (Springer)</span>
+              <span class="pub-year">2025</span>
+            </p>
+
+          </div>
+
+          <div class="pub-item">
+
+            <h3 class="pub-title">
+              IDTraffickers: An Authorship Attribution Dataset to link and connect Potential Human-Trafficking
+              Operations on Text Escort Advertisements
+            </h3>
+
+            <p class="pub-authors">
+              <b>Saxena, V.</b>, Bashpole, B., Van Dijck, G., &amp; Spanakis, G.
+            </p>
+
+            <p class="pub-venue">
+              <span class="venue-name">EMNLP 2023</span>
+              <span>pp. 8444–8464 · Singapore</span>
+              <span class="pub-year">2023</span>
+            </p>
+
+          </div>
+
+          <div class="pub-item">
+
+            <h3 class="pub-title">
+              VendorLink: An NLP approach for Identifying &amp; Linking Vendor Migrants &amp; Potential Aliases on
+              Darknet Markets
+            </h3>
+
+            <p class="pub-authors">
+              <b>Saxena, V.</b>, Rethmeier, N., Van Dijck, G., &amp; Spanakis, G.
+            </p>
+
+            <p class="pub-venue">
+              <span class="venue-name">ACL 2023 — 61st Annual Meeting of the ACL</span>
+              <span>pp. 8619–8639 · Toronto, Canada</span>
+              <span class="pub-year">2023</span>
+            </p>
+
+          </div>
+
+          <div class="pub-item">
+
+            <h3 class="pub-title">
+              Pychainlab: Analysing the Ethereum Network
+            </h3>
+
+            <p class="pub-authors">
+              Mühle, A., Grüner, A., <b>Saxena, V.</b>, &amp; Gayvoronskaya, T.
+            </p>
+
+            <p class="pub-venue">
+              <span class="venue-name">HPI Future SOC Lab — Proceedings 2018</span>
+              <span>(151), 175</span>
+              <span class="pub-year">2018</span>
+            </p>
+
+          </div>
+
+          <div class="pub-item">
+
+            <h3 class="pub-title">
+              TX-Ray: Quantifying and Explaining Model-Knowledge Transfer in (Un-)Supervised NLP
+            </h3>
+
+            <p class="pub-authors">
+              Rethmeier, N., <b>Saxena, V.</b>, &amp; Augenstein, I.
+            </p>
+
+            <p class="pub-venue">
+              <span class="venue-name">UAI 2020 — Uncertainty in Artificial Intelligence</span>
+              <span>pp. 440–449 · PMLR</span>
+              <span class="pub-year">2020</span>
+            </p>
+
+          </div>
+
+          <div class="pub-item">
+
+            <h3 class="pub-title">
+              PredNet and Predictive Coding: A Critical Review
+            </h3>
+
+            <p class="pub-authors">
+              Rane, R. P., Szügyi, E., <b>Saxena, V.</b>, Ofner, A., &amp; Stober, S.
+            </p>
+
+            <p class="pub-venue">
+              <span class="venue-name">ICMR 2020 — International Conference on Multimedia Retrieval</span>
+              <span>pp. 233–241</span>
+              <span class="pub-year">2020</span>
+            </p>
+
+          </div>
+
         </section>
 
-        <section class="contact-form">
+        <section class="timeline">
 
-          <h3 class="h3 form-title">Contact Form</h3>
-
-          <form action="#" class="form" data-form>
-
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="mic-outline"></ion-icon>
             </div>
 
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
+            <!--
+              EDIT HERE · PUBLICATIONS · Talks, teaching & reviewing
+              ──────────────────────────────────────────────────────────
+              Three <li class="timeline-item"> entries: talks, teaching, reviewer.
+              Edit the <p> text after each heading.
+              Search anchor: EDIT:TALKS
+              Full map of every file: EDITING.md
+            -->
+            <h3 class="h3">Talks, teaching &amp; reviewing</h3>
+          </div>
 
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
-            </button>
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Talks &amp; workshops</h4>
+
+              <p class="timeline-text">
+                Connecting Illegal Vendors on Online Markets (Lp4J 2026) · MATCHED (ACL 2025) · Connecting Illegal
+                Vendors on Darknet Markets (AMLD EPFL 2024) · ColBERT-XM (University of Lausanne 2024) · IDTraffickers
+                (EMNLP 2023) · VendorLink (ACL 2023) · Introduction to Large Language Models (Maastricht University
+                2023) · Identifying &amp; linking Darknet vendors through NLP (CLIN 2022) · TX-Ray (UAI 2020).
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Teaching</h4>
+
+              <p class="timeline-text">
+                Introduction to Data Science, Advanced Legal Analytics and Exploratory Data Analysis at Maastricht
+                University; Unsupervised NLP, Deep Learning and Generative Models at TU Berlin.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Reviewer</h4>
+
+              <p class="timeline-text">
+                Nature (2025) · ACL (2024) · NLLP (2023–24) · EMNLP (2023) · JURIX (2023) · CLSR (2023) · IJAIT (2023) ·
+                EWAF (2023).
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        EDIT HERE · PAGE 4 — READING
+        ────────────────────────────────────────────────────────────
+        The book list itself is NOT in this file. It lives in
+        assets/js/books.js, one { ... } object per book — that is the
+        file to edit, add to, or delete lines from.
+        This block is only the page furniture: intro text, the manual
+        entry form, the filter tabs and the buttons.
+        Import / refresh the list:  python3 tools/import_goodreads.py
+        Full map of every file: EDITING.md
+        Search anchor: EDIT:READING
+        ────────────────────────────────────────────────────────────
+      -->
+
+      <article class="reading" data-page="reading">
+
+        <header>
+          <h2 class="h2 article-title">Reading</h2>
+        </header>
+
+        <section class="reading-intro">
+          <p>
+            Books I have finished, books I am working through, and the copies I own in one
+            form or another. The list is imported from my Goodreads library and kept honest
+            by hand.
+          </p>
+        </section>
+
+        <details class="reading-add">
+
+          <summary>Add a book by hand</summary>
+
+          <form class="reading-form" data-book-form>
+
+            <label class="reading-field">
+              <span>Title</span>
+              <input type="text" name="title" required placeholder="The book's title">
+            </label>
+
+            <label class="reading-field">
+              <span>Author</span>
+              <input type="text" name="author" placeholder="Author name">
+            </label>
+
+            <label class="reading-field">
+              <span>Your rating</span>
+              <select name="rating">
+                <option value="0">Not rated</option>
+                <option value="5">★★★★★</option>
+                <option value="4">★★★★☆</option>
+                <option value="3">★★★☆☆</option>
+                <option value="2">★★☆☆☆</option>
+                <option value="1">★☆☆☆☆</option>
+              </select>
+            </label>
+
+            <label class="reading-field">
+              <span>Year finished</span>
+              <input type="number" name="year" min="1900" max="2100" placeholder="2025">
+            </label>
+
+            <label class="reading-field reading-field-wide">
+              <span>Link</span>
+              <input type="url" name="link" placeholder="https://www.goodreads.com/book/show/...">
+            </label>
+
+            <fieldset class="reading-form-tags">
+              <legend>Shelves</legend>
+              <label class="reading-tag"><input type="checkbox" name="read"><span>Read</span></label>
+              <label class="reading-tag"><input type="checkbox" name="want"><span>Want to read</span></label>
+              <label class="reading-tag"><input type="checkbox" name="physical"><span>Physical copy</span></label>
+              <label class="reading-tag"><input type="checkbox" name="kindle"><span>Kindle copy</span></label>
+            </fieldset>
+
+            <button type="submit" class="reading-btn">Add to the list</button>
+
+            <p class="reading-form-note">
+              Added books are saved in this browser only. Click "Export books data" to get
+              the file with everything in it, then put that file back in
+              <code>assets/js/</code> so visitors see it too.
+            </p>
 
           </form>
 
-        </section>
+        </details>
+
+        <div class="reading-controls">
+
+          <div class="reading-tabs" role="tablist" aria-label="Filter books">
+            <button class="reading-tab" role="tab" data-reading-filter="all" aria-selected="true">
+              All <span data-tab-count>0</span>
+            </button>
+            <button class="reading-tab" role="tab" data-reading-filter="read" aria-selected="false">
+              Read <span data-tab-count>0</span>
+            </button>
+            <button class="reading-tab" role="tab" data-reading-filter="want" aria-selected="false">
+              Want to read <span data-tab-count>0</span>
+            </button>
+            <button class="reading-tab" role="tab" data-reading-filter="physical" aria-selected="false">
+              Physical copy <span data-tab-count>0</span>
+            </button>
+            <button class="reading-tab" role="tab" data-reading-filter="kindle" aria-selected="false">
+              Kindle copy <span data-tab-count>0</span>
+            </button>
+          </div>
+
+          <input type="search" class="reading-search" data-reading-search
+            placeholder="Search title or author" aria-label="Search books">
+
+        </div>
+
+        <p class="reading-status" data-reading-status aria-live="polite"></p>
+
+        <ol class="reading-list" data-reading-list></ol>
+
+        <div class="reading-actions">
+          <button class="reading-btn" data-reading-export>Export books data</button>
+          <button class="reading-btn reading-btn-quiet" data-reading-reset>Reset to file version</button>
+        </div>
+
+        <noscript>
+          <p class="reading-status">This list needs JavaScript to filter. The books are all in
+            assets/js/books.js if you want to read them in the file instead.</p>
+        </noscript>
 
       </article>
 
@@ -1189,6 +1098,12 @@
     - custom js link
   -->
   <script src="./assets/js/script.js"></script>
+
+  <!--
+    - reading list data and page logic
+  -->
+  <script src="./assets/js/books.js"></script>
+  <script src="./assets/js/reading.js"></script>
 
   <!--
     - ionicon link
